@@ -2,7 +2,7 @@
 
 ## 问题描述
 
-Beyond Compare 在使用了官方的 Java to source 插件后，在对比 class 文件时，仍然会出现转换错误的情况。即使使用其他替代反编译器（如 `procyon-decompiler`），部分文件依然会出现转换错误。
+Beyond Compare 在使用了官方的 Java to source 插件后，在对比 class 文件时，仍然会出现转换错误的情况。即使使用其他替代反编译器（如 procyon-decompiler），部分文件依然会出现转换错误。
 
 ## 解决方案
 
@@ -15,8 +15,8 @@ Beyond Compare 在使用了官方的 Java to source 插件后，在对比 class 
 1.  **下载** 本仓库中的 `BCFormats 2.zip` 文件，并解压。
 2.  **打开 Beyond Compare 5**。
 3.  点击主菜单中的 **`工具(T)`** -> **`导入设置(I)...`**。
-    
-    *(您可以在此处自行添加软件截图)*
+ <img width="1907" height="1045" alt="屏幕截图 2025-09-10 095102" src="https://github.com/user-attachments/assets/c8012c5a-c044-4fcb-b349-65a15718c41f" />
+
 4.  在弹出的文件选择对话框中，找到并选中刚才下载并解压的 **`BCFormats 2`** 文件。
 5.  根据提示重启 Beyond Compare。
 
@@ -50,8 +50,9 @@ Please import this configuration directly within the Beyond Compare software:
 1.  **Download** the `BCFormats 2.zip` file from this repository and extract it.
 2.  **Open Beyond Compare 5**.
 3.  Click on the main menu and select **`Tools(T)`** -> **`Import Settings(I)...`**.
-    ![*Image: Tools -> Import Settings menu screenshot*]()
-    *(You can add your own software screenshot here)*
+   <img width="1907" height="1045" alt="屏幕截图 2025-09-10 095102" src="https://github.com/user-attachments/assets/555801bc-6d7e-4b27-b235-0b3beaa22d01" />
+
+  
 4.  In the file selection dialog that appears, locate and select the downloaded and extracted **`BCFormats 2`** file.
 5.  Restart Beyond Compare as prompted.
 
